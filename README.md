@@ -1,3 +1,5 @@
+SIDHU CYBER COMMAND
+
 ███████╗██╗██████╗ ██╗  ██╗██╗   ██╗
 ██╔════╝██║██╔══██╗██║  ██║██║   ██║
 ███████╗██║██║  ██║███████║██║   ██║
@@ -5,15 +7,13 @@
 ███████║██║██████╔╝██║  ██║╚██████╔╝
 ╚══════╝╚═╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝
 
-SIDHU CYBER COMMAND
-
 +--------------------------------------+
-|           SYSTEM ONLINE              |
-|--------------------------------------|
-|  PLATFORM   : ANDROID / TERMUX       |
-|  ENGINE     : PYTHON 3               |
-|  MODE       : SIMULATION             |
-|  STATUS     : OPERATIONAL            |
+|             SYSTEM ONLINE            |
++--------------------------------------+
+| PLATFORM   : ANDROID / TERMUX        |
+| ENGINE     : PYTHON 3                |
+| MODE       : SIMULATION              |
+| STATUS     : OPERATIONAL             |
 +--------------------------------------+
 
 [ 01 ] PROJECT OVERVIEW
@@ -87,7 +87,7 @@ activity as a simulation.
 
 +--------------------------------------+
 |                                      |
-|     OBSERVE  >  ANALYSE  >  LEARN    |
+|       OBSERVE > ANALYSE > LEARN      |
 |                                      |
 |          UNDERSTAND SECURITY         |
 |                                      |
@@ -103,5 +103,5 @@ STATUS        : ACTIVE DEVELOPMENT
 LICENSE       : MIT
 
 ========================================
-          END OF TRANSMISSION
+           END OF TRANSMISSION
 ========================================
