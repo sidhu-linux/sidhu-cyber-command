@@ -43,12 +43,12 @@ A mobile terminal experience designed to explore cybersecurity concepts through 
 |          OPERATION DIRECTORY         |
 +--------------------------------------+
 | 01. WIFI SECURITY SIMULATION         |
-| 02. PASSWORD SECURITY SIMULATION    |
-| 03. SERVER ACCESS SIMULATION        |
-| 04. NETWORK ANALYSIS SIMULATION     |
-| 05. CRYPTOGRAPHY DEMONSTRATION      |
-| 06. SECURITY DIAGNOSTICS            |
-| 07. ADDITIONAL SIMULATED OPERATIONS |
+| 02. PASSWORD SECURITY SIMULATION     |
+| 03. SERVER ACCESS SIMULATION         |
+| 04. NETWORK ANALYSIS SIMULATION      |
+| 05. CRYPTOGRAPHY DEMONSTRATION       |
+| 06. SECURITY DIAGNOSTICS             |
+| 07. ADDITIONAL SIMULATED OPERATIONS  |
 +--------------------------------------+
 
 [ 04 ] TECHNOLOGY STACK
