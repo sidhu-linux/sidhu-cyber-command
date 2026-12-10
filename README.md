@@ -1,76 +1,100 @@
-SIDHU CYBER COMMAND
+███████╗██╗██████╗ ██╗  ██╗██╗   ██╗
+██╔════╝██║██╔══██╗██║  ██║██║   ██║
+███████╗██║██║  ██║███████║██║   ██║
+╚════██║██║██║  ██║██╔══██║██║   ██║
+███████║██║██████╔╝██║  ██║╚██████╔╝
+╚══════╝╚═╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝
 
-An interactive cybersecurity-themed terminal for Android Termux.
+⚡ SIDHU CYBER COMMAND
 
-SIDHU CYBER COMMAND is a Python-based terminal application featuring simulated cybersecurity operations, animated terminal output and SMS notifications through Termux:API.
+«"SYSTEM STATUS: ONLINE"
 
-Features
+"ENVIRONMENT: ANDROID / TERMUX"
 
-- 16 interactive cybersecurity operations.
-- Hacker-inspired terminal interface.
-- Continuous animated activity logs.
-- Simulated network data streams.
-- Maximum 60-second operation duration.
-- Automatic SMS simulation notifications.
-- Interactive operation menu.
-- Android Termux compatibility.
+"CORE ENGINE: PYTHON 3"
 
-Operations
+"MODE: CYBERSECURITY SIMULATION"»
 
-1. Wi-Fi Security Simulation
-2. Password Security Audit
-3. Server Access Simulation
-4. Cryptocurrency Mining Simulation
-5. Network Scanning Simulation
-6. Port Scanning Simulation
-7. Firewall Analysis
-8. Database Security Simulation
-9. IP Intelligence
-10. Packet Analysis Simulation
-11. Phishing Awareness Simulation
-12. Encryption Simulation
-13. Vulnerability Assessment Simulation
-14. Digital Forensics Simulation
-15. Remote Access Security Audit
-16. Complete Security Assessment
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Requirements
+◈ ABOUT THE PROJECT
 
-- Android
-- Termux
-- Python 3
-- Termux:API
-- SMS permission and an active SIM for SMS notifications
+SIDHU CYBER COMMAND is a Python-powered, interactive cybersecurity simulation terminal developed for Android devices using Termux.
 
-Installation
+It transforms a conventional command-line environment into a cyber-inspired interface featuring animated execution logs, interactive operation menus, simulated security workflows, and optional SMS notifications.
 
-pkg update && pkg upgrade
-pkg install python termux-api git
+Not just a terminal interface. A controlled environment for exploring cybersecurity concepts.
 
-Clone the repository:
+◈ CORE FEATURES
+
+[01] Interactive Cyber Terminal
+[02] Animated Execution Interface
+[03] Cybersecurity Operation Simulations
+[04] Network Security Scenarios
+[05] Password Security Scenarios
+[06] Server Security Scenarios
+[07] Hexadecimal Data Animations
+[08] 60-Second Execution Limit
+[09] Optional SMS Notifications
+[10] Android Termux Integration
+
+◈ OPERATION ENVIRONMENT
+
+┌──────────────────────────────────┐
+│       CYBER COMMAND MENU          │
+├──────────────────────────────────┤
+│ 01. Wi-Fi Security Simulation     │
+│ 02. Password Security Simulation │
+│ 03. Server Access Simulation     │
+│ 04. Network Analysis Simulation  │
+│ 05. Cryptography Demonstration   │
+│ 06. Security Diagnostics        │
+│ 07. Additional Simulated Tasks   │
+└──────────────────────────────────┘
+
+◈ TECHNOLOGY STACK
+
+LANGUAGE       : Python 3
+PLATFORM       : Android
+ENVIRONMENT    : Termux
+INTEGRATION    : Termux:API
+DEPENDENCIES   : Lightweight
+
+◈ INSTALLATION
+
+pkg update && pkg upgrade -y
+pkg install python termux-api git -y
 
 git clone https://github.com/YOUR_USERNAME/sidhu-cyber-command.git
 
-Enter the directory:
-
 cd sidhu-cyber-command
-
-Run:
 
 python sidhu_cyber_command.py
 
-Important Notice
+◈ SECURITY NOTICE
 
-This project provides visual simulations and local diagnostics. It does not perform unauthorized access, password attacks, Wi-Fi exploitation, cryptocurrency mining or device compromise.
+[!] EDUCATIONAL SIMULATION PROJECT
 
-SMS notifications explicitly identify operations as simulations.
+This application does not perform unauthorized
+access, password cracking, Wi-Fi exploitation,
+cryptocurrency mining, or device compromise.
 
-Use any real diagnostic capabilities only on systems and networks you are authorized to test.
+All cybersecurity operations are simulated.
 
-Author
+SMS notifications, when enabled, clearly identify
+the activity as a simulation.
 
-SIDHU
+◈ PROJECT PHILOSOPHY
 
-License
+    OBSERVE  >  ANALYSE  >  LEARN  >  IMPROVE
 
-MIT License.
+Explore technology. Understand security. Experiment responsibly.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PROJECT: SIDHU CYBER COMMAND
+VERSION: 1.0.0
+STATUS: ACTIVE DEVELOPMENT
+LICENSE: MIT
+
+"[ END OF TRANSMISSION ]"
